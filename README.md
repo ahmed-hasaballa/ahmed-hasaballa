@@ -10,7 +10,7 @@ I'm **Ahmed Samir**, a **Data Analyst**.
 
 ## Projects
 
-- **[Churn-Analysis](https://github.com/ahmed-hasaballa/Churn-Analysis)**: a Jupyter notebook analysing customer churn.
+- **[Churn-Analysis](https://github.com/ahmed-hasaballa/Churn-Analysis)**: exploratory analysis of 440K+ telecom customers to find the behaviours linked to churn (Python, Pandas, Seaborn).
 
 ## Contact
 
