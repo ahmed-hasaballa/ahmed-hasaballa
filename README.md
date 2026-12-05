@@ -11,6 +11,7 @@ I'm **Ahmed Samir**, a **Data Analyst**.
 ## Projects
 
 - **[Churn-Analysis](https://github.com/ahmed-hasaballa/Churn-Analysis)**: exploratory analysis of 440K+ telecom customers to find the behaviours linked to churn (Python, Pandas, Seaborn).
+- **[SQL Music Store Analysis](https://github.com/ahmed-hasaballa/sql-music-store-analysis)**: answering business questions for a digital music store with SQL (joins, CTEs, window functions).
 
 ## Contact
 
